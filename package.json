@@ -1,0 +1,16 @@
+{
+  "name": "homework-manager",
+  "version": "1.0.0",
+  "description": "A cross-platform homework manager app",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js 3000"
+  },
+  "keywords": ["homework", "education", "productivity"],
+  "author": "Homework Manager",
+  "license": "MIT",
+  "dependencies": {
+    "dexie": "^3.2.4"
+  }
+}
