@@ -7,8 +7,6 @@ db.version(1).stores({
 // DOM Elements
 const assignmentsContainer = document.getElementById('assignmentsContainer');
 const addAssignmentBtn = document.getElementById('addAssignmentBtn');
-const backupBtn = document.getElementById('backupBtn');
-const restoreBtn = document.getElementById('restoreBtn');
 const assignmentModal = document.getElementById('assignmentModal');
 const closeModal = document.querySelector('.close');
 const cancelModal = document.getElementById('cancelModal');
@@ -51,16 +49,6 @@ function setupEventListeners() {
     addAssignmentBtn.addEventListener('click', openAddModal);
     closeModal.addEventListener('click', closeModals);
     cancelModal.addEventListener('click', closeModals);
-
-    // Backup and restore
-    backupBtn.addEventListener('click', backupData);
-    restoreBtn.addEventListener('click', () => {
-        const input = document.createElement('input');
-        input.type = 'file';
-        input.accept = '.json';
-        input.onchange = handleRestoreFile;
-        input.click();
-    });
 
     // Search functionality
     searchInput.addEventListener('input', loadAssignments);
